@@ -20,7 +20,7 @@
 }
 
 .logo {
-  background-image: url("looog.png");
+  background-image: url("Images/looog.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -225,7 +225,7 @@ font-size: 15px;
   font-size:14px ;
 }
 .hero{
-  background-image: url("1.jpg");
+  background-image: url("Images/1.jpg");
   height: 350px;
   background-size:cover;
   background-repeat: no-repeat;
