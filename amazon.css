@@ -312,3 +312,468 @@ margin-right:8px ;
 margin-left: 19px;
 margin-top:10px ;
 }
+
+/* ── Large Desktops (1200px+) ── */
+@media only screen and (min-width: 1200px) {
+    .navsearch {
+        width: 680px;
+    }
+    .box {
+        width: 22%;
+    }
+}
+ 
+/* ── Standard Desktops / Laptops (992px – 1199px) ── */
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+    .navsearch {
+        width: 480px;
+    }
+    .box {
+        width: 22%;
+        height: auto;
+        min-height: 320px;
+    }
+    .del {
+        display: none; /* hide delivery section to save space */
+    }
+    .opt div {
+        font-size: 12px;
+        margin-left: 10px;
+    }
+    .deal {
+        font-size: 12px;
+    }
+}
+ 
+/* ── Tablets Landscape (769px – 991px) ── */
+@media only screen and (max-width: 991px) and (min-width: 769px) {
+    /* Navbar */
+    .navbar {
+        height: auto;
+        padding: 8px 10px;
+        gap: 6px;
+        justify-content: space-between;
+    }
+    .navsearch {
+        width: 100%;
+        order: 3;          /* push search to its own row */
+        flex-basis: 100%;
+        margin: 6px 0;
+    }
+    .navsearch input {
+        width: 100%;
+        flex: 1;
+    }
+    .del {
+        display: none;
+    }
+    .lang-selector {
+        margin-left: 5px;
+    }
+ 
+    /* Panel */
+    .pannel {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 6px 10px;
+        gap: 6px;
+    }
+    .opt {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 6px;
+    }
+    .opt div {
+        font-size: 12px;
+        margin-left: 8px;
+    }
+    .deal {
+        font-size: 12px;
+        width: 100%;
+        padding: 4px 0;
+    }
+ 
+    /* Hero */
+    .hero {
+        height: 250px;
+    }
+    .msg {
+        font-size: 13px;
+        height: auto;
+        padding: 8px 12px;
+        text-align: center;
+        width: 98%;
+    }
+ 
+    /* Main boxes – 2 per row */
+    .main {
+        gap: 12px;
+        padding: 12px;
+    }
+    .box {
+        width: 47%;
+        height: auto;
+        min-height: 300px;
+        margin-bottom: 12px;
+    }
+    .boximg {
+        height: 200px;
+    }
+    .images {
+        width: auto;
+        height: auto;
+    }
+    .img {
+        width: 100%;
+        height: 100px;
+    }
+    .dhr2 {
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+}
+ 
+/* ── Tablets Portrait & Large Phones (481px – 768px) ── */
+@media only screen and (max-width: 768px) and (min-width: 481px) {
+    /* Navbar */
+    .navbar {
+        height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 8px;
+        justify-content: space-between;
+        gap: 4px;
+    }
+ 
+    /* Logo row stays on top */
+    .navlogo {
+        order: 1;
+        flex-shrink: 0;
+    }
+ 
+    /* Search full width on second row */
+    .navsearch {
+        order: 5;
+        width: 100%;
+        flex-basis: 100%;
+        margin: 4px 0;
+        height: 38px;
+    }
+    .navsearch input {
+        width: 100%;
+        flex: 1;
+    }
+ 
+    /* Hide delivery location on small screens */
+    .del {
+        display: none;
+    }
+    .lang-selector {
+        order: 2;
+        margin-left: 0;
+    }
+    .helo {
+        order: 3;
+    }
+    .ret {
+        order: 4;
+    }
+    .cart {
+        order: 4;
+    }
+ 
+    /* Panel */
+    .pannel {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 6px 10px;
+        gap: 5px;
+        justify-content: flex-start;
+    }
+    .opt {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 4px;
+    }
+    .opt div {
+        font-size: 12px;
+        margin-left: 8px;
+        white-space: nowrap;
+    }
+    .deal {
+        font-size: 12px;
+        width: 100%;
+        padding: 3px 0;
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+ 
+    /* Hero */
+    .hero {
+        height: 220px;
+        background-position: center;
+    }
+    .msg {
+        font-size: 12px;
+        height: auto;
+        padding: 8px 12px;
+        text-align: center;
+        width: 98%;
+        line-height: 1.4;
+    }
+ 
+    /* Main – 2 columns */
+    .main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+        justify-content: space-between;
+    }
+    .box {
+        width: 48%;
+        height: auto;
+        min-height: 280px;
+        margin-bottom: 10px;
+    }
+    .boximg {
+        height: 160px;
+    }
+    .boxcontent {
+        margin: 8px 10px;
+    }
+    h1 {
+        font-size: 16px;
+    }
+    .bh1, .bh1c {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+    .images {
+        width: auto;
+        height: auto;
+        margin-left: 10px;
+        gap: 6px;
+    }
+    .img {
+        width: 100%;
+        height: 90px;
+    }
+    .dhr2 {
+        margin-top: 12px;
+        margin-bottom: 12px;
+        margin-left: 10px;
+        font-size: 13px;
+    }
+    .dhr {
+        font-size: 12px;
+    }
+}
+ 
+/* ── Mobile Phones (max 480px) ── */
+@media only screen and (max-width: 480px) {
+    /* Navbar – vertical stack */
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 8px;
+        gap: 4px;
+    }
+ 
+    /* Logo + cart on same row */
+    .navlogo {
+        width: 90px;
+        height: 40px;
+    }
+    .logo {
+        width: 90px;
+        height: 40px;
+    }
+ 
+    /* Search bar full width */
+    .navsearch {
+        width: 100%;
+        height: 38px;
+        margin: 4px 0;
+        border-radius: 4px;
+    }
+    .navsearch input {
+        width: 100%;
+        flex: 1;
+        font-size: 13px;
+    }
+    .ser {
+        width: 40px;
+        font-size: 11px;
+        padding: 0 3px;
+    }
+    .searchicon {
+        width: 36px;
+    }
+ 
+    /* Hide delivery, show only essentials */
+    .del {
+        display: none;
+    }
+    .lang-selector {
+        margin-left: 0;
+    }
+    .lang-box {
+        padding: 4px 6px;
+        font-size: 12px;
+    }
+    .sign {
+        font-size: 10px;
+    }
+    .accounts {
+        font-size: 12px;
+    }
+    .r {
+        font-size: 10px;
+    }
+    .return {
+        font-size: 12px;
+    }
+    .cart i {
+        font-size: 22px;
+    }
+    .cart {
+        font-size: 0.75rem;
+    }
+ 
+    /* Inline group: lang + helo + ret + cart */
+    .helo.border, .ret.border, .cart, .border {
+        margin-top: 4px;
+    }
+ 
+    /* Panel */
+    .pannel {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 12px;
+        gap: 6px;
+    }
+    .opt {
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 6px;
+    }
+    .opt div {
+        font-size: 11px;
+        margin-left: 0;
+        white-space: nowrap;
+    }
+    .deal {
+        font-size: 11px;
+        border-top: 1px solid rgba(255,255,255,0.2);
+        padding-top: 4px;
+        width: 100%;
+    }
+ 
+    /* Hero */
+    .hero {
+        height: 180px;
+        background-position: top center;
+    }
+    .msg {
+        font-size: 11px;
+        height: auto;
+        padding: 8px 10px;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 10px;
+        line-height: 1.5;
+    }
+ 
+    /* Main – single column stack */
+    .main {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 8px;
+    }
+    .box {
+        width: 100%;
+        height: auto;
+        min-height: unset;
+    }
+    .boximg {
+        height: 180px;
+    }
+    .boxcontent {
+        margin: 10px 12px;
+        margin-bottom: 10px;
+    }
+    h1 {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+    .bh1, .bh1c {
+        font-size: 15px;
+        margin-left: 12px;
+        margin-top: 8px;
+    }
+    /* 2×2 grid images fit properly */
+    .images {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: calc(100% - 24px);
+        height: auto;
+        margin: 12px 12px 0;
+        gap: 8px;
+    }
+    .img {
+        width: 100%;
+        height: 110px;
+        margin-bottom: 0;
+    }
+    .dhr2 {
+        margin-top: 12px;
+        margin-bottom: 12px;
+        margin-left: 12px;
+        font-size: 13px;
+    }
+    .dhr {
+        font-size: 12px;
+        margin-top: 6px;
+    }
+ 
+    /* Dropdown adjustments */
+    .lang-dropdown {
+        width: 10em;
+        font-size: 12px;
+    }
+    .signdropdown {
+        min-width: 200px;
+        right: auto;
+        left: 0;
+    }
+}
+ 
+/* ── Very small phones (max 360px) ── */
+@media only screen and (max-width: 360px) {
+    .navsearch {
+        height: 34px;
+    }
+    .hero {
+        height: 150px;
+    }
+    .msg {
+        font-size: 10px;
+    }
+    .opt div {
+        font-size: 10px;
+    }
+    h1, .bh1, .bh1c {
+        font-size: 13px;
+    }
+    .img {
+        height: 90px;
+    }
+    .boximg {
+        height: 150px;
+    }
+}
+ 
